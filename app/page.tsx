@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import { questionBank } from "../data/questions";
+import { questionBank } from "../data/java";
 
 function shuffleArray(array) {
   return [...array].sort(() => Math.random() - 0.5);
